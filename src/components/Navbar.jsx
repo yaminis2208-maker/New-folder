@@ -1,4 +1,3 @@
-
 function Navbar({ cartCount }) {
   return (
     <nav className="navbar">

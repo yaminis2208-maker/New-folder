@@ -1,4 +1,3 @@
-
 function ProductCard({ name, price, image, category, onAddToCart }) {
   return (
     <div className="product-card">

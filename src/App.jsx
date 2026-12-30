@@ -11,10 +11,16 @@ function App() {
   return (
     <>
       <Navbar cartCount={cartCount} />
+
+      <div className="hero-image">
+        <img src="/hero.png" alt="Resin Art" />
+      </div>
+
       <Home
         cartCount={cartCount}
         setCartCount={setCartCount}
       />
+
       <Footer />
     </>
   );
